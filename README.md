@@ -9,7 +9,7 @@ cat <<EOF > ~/Library/LaunchAgents/com.user.llmproxy.plist
     <key>ProgramArguments</key>
     <array>
         <string>/Users/bright/.nvm/versions/node/v22.16.0/bin/node</string>
-        <string>/Users/bright/Documents/engineering/scripts/llmproxy/llmproxy.js</string>
+        <string>/Users/bright/Documents/dev/scripts/llmproxy/llmproxy.js</string>
     </array>
     <key>RunAtLoad</key>
     <true/>
